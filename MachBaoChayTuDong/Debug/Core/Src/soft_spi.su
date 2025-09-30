@@ -1,0 +1,9 @@
+../Core/Src/soft_spi.c:13:6:delay_tics	24	static,ignoring_inline_asm
+../Core/Src/soft_spi.c:22:6:soft_spi_init	4	static
+../Core/Src/soft_spi.c:44:6:soft_spi_set_bit_order	16	static
+../Core/Src/soft_spi.c:57:6:soft_spi_set_data_mode	16	static
+../Core/Src/soft_spi.c:80:6:soft_spi_set_clock_divider	16	static
+../Core/Src/soft_spi.c:225:6:soft_spi_write	24	static
+../Core/Src/soft_spi.c:254:6:soft_spi_write16	24	static
+../Core/Src/soft_spi.c:291:6:soft_spi_wr	24	static
+../Core/Src/soft_spi.c:303:6:soft_spi_wr16	24	static

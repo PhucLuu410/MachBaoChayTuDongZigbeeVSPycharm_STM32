@@ -1,0 +1,3 @@
+../Core/Src/touch.c:127:6:TouchIsTouched	16	static
+../Core/Src/touch.c:133:6:TouchGetCalibratedPoint	64	static
+../Core/Src/touch.c:181:6:TouchCalibrate	64	static

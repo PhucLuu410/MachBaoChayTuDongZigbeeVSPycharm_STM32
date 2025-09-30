@@ -1,0 +1,7 @@
+../Core/Src/pins_ext.c:3:6:tic_delay	24	static,ignoring_inline_asm
+../Core/Src/pins_ext.c:12:10:pin_read	16	static
+../Core/Src/pins_ext.c:27:6:pin_write	24	static
+../Core/Src/pins_ext.c:41:6:pin_toggle	16	static
+../Core/Src/pins_ext.c:48:6:pin_pulse_hi_low	24	static
+../Core/Src/pins_ext.c:58:6:pin_pulse_low_hi	24	static
+../Core/Src/pins_ext.c:68:6:pin_mode	64	static

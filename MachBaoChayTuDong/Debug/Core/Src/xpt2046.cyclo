@@ -1,0 +1,2 @@
+../Core/Src/xpt2046.c:7:6:pin_pen_on	1
+../Core/Src/xpt2046.c:12:6:get_point	1

@@ -1,0 +1,9 @@
+../Core/Src/soft_spi.c:13:6:delay_tics	2
+../Core/Src/soft_spi.c:22:6:soft_spi_init	1
+../Core/Src/soft_spi.c:44:6:soft_spi_set_bit_order	3
+../Core/Src/soft_spi.c:57:6:soft_spi_set_data_mode	5
+../Core/Src/soft_spi.c:80:6:soft_spi_set_clock_divider	1
+../Core/Src/soft_spi.c:225:6:soft_spi_write	7
+../Core/Src/soft_spi.c:254:6:soft_spi_write16	7
+../Core/Src/soft_spi.c:291:6:soft_spi_wr	3
+../Core/Src/soft_spi.c:303:6:soft_spi_wr16	3

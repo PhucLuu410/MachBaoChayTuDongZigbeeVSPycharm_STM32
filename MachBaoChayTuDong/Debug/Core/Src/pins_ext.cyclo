@@ -1,0 +1,7 @@
+../Core/Src/pins_ext.c:3:6:tic_delay	2
+../Core/Src/pins_ext.c:12:10:pin_read	2
+../Core/Src/pins_ext.c:27:6:pin_write	2
+../Core/Src/pins_ext.c:41:6:pin_toggle	1
+../Core/Src/pins_ext.c:48:6:pin_pulse_hi_low	1
+../Core/Src/pins_ext.c:58:6:pin_pulse_low_hi	1
+../Core/Src/pins_ext.c:68:6:pin_mode	6
